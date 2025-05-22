@@ -29,6 +29,7 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | livestock  | Content Cell  |
 | papergoods | Content Cell  |
 | plantation | Content Cell  |
+| transportation     | Content Cell  |
 | weapon     | Content Cell  |
 
 
