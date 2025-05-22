@@ -4,7 +4,7 @@ This schema was created by using...Roma...include link...
 
 The following links can provide more guidance on the schema and elements used within this project:
 
-* [Elements](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Elements)
+* [Attributes](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Attributes)
 * [Sources](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Sources)
 
 
