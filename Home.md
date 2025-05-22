@@ -8,7 +8,7 @@ The following links can provide more guidance on the schema and elements used wi
 * [Sources](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Sources)
 
 
-Disclaimer:
+Disclaimer #1
  
 There are a few decisions that I made that I grappled with and thoroughly explored. I recognize that some may disagree with my final decisions, and I welcome those critiques. 
 
@@ -16,4 +16,9 @@ Because these probate records are from the 17th and 18th centuries, enslaved ind
 
 Even though that 17th, 18th, and 19th century laws uphold the idea that enslaved individuals are categorized as inheritable property, I ****do not**** include enslaved individuals within the <measure> element. To denote that yes, this person was enslaved, when using the <perName type ""> element, and when their is an enslaved individual mentioned, it appears as follows: <persName type= "enslaved">... 
 
-An example of this 
+An example of this can be found in the file "MD_CC_PRO_038_1669_Bayne". In this probate record, I have encoded the following: I give also unto my said son John one negro called <persName type="enslaved"><unclear reason="illegible">Balloy</unclear></persName>.
+
+Here, I do not have Balloy in a <measure> attribute. Because this 
+
+
+Disclaimer #2
