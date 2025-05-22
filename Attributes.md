@@ -32,10 +32,11 @@ The measure attribute...
 
 
 ### persName
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+There are several types of relationships mentioned within the various probate records. Below are the most common:
+| First Header  | 
+| ------------- |
+| Content Cell  | 
+| Content Cell  |
 
 
 ### placename
