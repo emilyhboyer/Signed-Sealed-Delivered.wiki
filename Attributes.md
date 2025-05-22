@@ -1,7 +1,7 @@
 | Attribute Name  | Description |
 | ------------- | ------------- |
 | body          | Used after text to denote the main body of the encoded text|
-| catchwords    | Content Cell  |
+| catchwords    | Catchwords are words that appear at the bottom of a text, often on their own line. It is the same word that appears first on the next page. A catchwords attribute is followed by a pb attribute |
 | div           | Used to denote divisions within a body of text|
 | head          | Denotes a header within a body of text i.e. John Smith Will|
 | lb            | Follows the initial p attribute; denotes separate lines within a document (acting as a shift) |
