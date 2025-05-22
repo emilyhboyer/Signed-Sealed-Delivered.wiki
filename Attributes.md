@@ -7,8 +7,8 @@
 |[measure](#measure) | Used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable   |
 | name          | Used to mark a name not belonging to a person; often cows and horses were given unique names to better identify them  |
 | p             | Paragraph; is accompanied by an p/ tag to note the end of a paragraph |
-| pb.           | Page break; if a probate is longer than one page. Can be used within a paragraph |
-| persName      | Used to identify name of an individual; only used once per individual within a given probate. Accompanied by type="" and xml: id |
+| pb           | Page break; if a probate is longer than one page. Can be used within a paragraph |
+| [persName](#persName)      | Used to identify name of an individual; only used once per individual within a given probate. Accompanied by type="" and xml: id |
 | place name    | Content Cell  |
 | surname       | Content Cell  |
 | text          | Content Cell  |
@@ -30,7 +30,7 @@ The measure attribute...
 | Content Cell  | Content Cell  |
 
 
-persName
+### persName
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
