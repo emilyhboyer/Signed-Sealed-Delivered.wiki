@@ -14,12 +14,12 @@
 | surname       | Used for every persName to denote a surname (if applicable) |
 | text          | Used at the beginning of a document to denote the start of the text; body immediately follows, then div, head, p, lb  |
 | unclear       | Used to denote when a word, phrase, sentence is unclear due to damage to primary document, handwriting, etc. Is followed by reason=""|
-| xml: id       |Is included within a perName attribute and within a measure attribute. Ex.: persName type="nephew" xml:id="JohnMunJr"...<measure commodity="livestock" unit="1" xml:id="JohnMunJr"; This helps to link individuals to the items in which they are inheriting |
+| xml: id       |Included within a perName attribute and within a measure attribute. Ex.: persName type="nephew" xml:id="JohnMunJr"...<measure commodity="livestock" unit="1" xml:id="JohnMunJr"; This helps to link individuals to the items in which they are inheriting |
 
 
 
 ### measure
-The measure attribute...
+The measure attribute is used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable. 
 | Commodity     | Description |
 | ------------- | ------------- |
 | clothes    | Content Cell  |
