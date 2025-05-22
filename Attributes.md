@@ -9,7 +9,7 @@
 | p             | Paragraph; is accompanied by an p/ tag to note the end of a paragraph |
 | pb           | Page break; if a probate is longer than one page. Can be used within a paragraph |
 | [persName](#persName)      | Used to identify name of an individual; only used once per individual within a given probate. Accompanied by type="" and xml: id |
-| place name    | Content Cell  |
+| [placename](#placename)     | Used every time a location/province/city are mentioned  |
 | surname       | Content Cell  |
 | text          | Content Cell  |
 | unclear       | Content Cell  |
@@ -37,3 +37,6 @@ The measure attribute...
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
+
+
+### placename
