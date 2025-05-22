@@ -1,12 +1,14 @@
 | Attribute Name  | Description |
 | ------------- | ------------- |
 | body          | Used after text to denote the main body of the encoded text|
+| catchwords    | Content Cell  |
 | div           | Used to denote divisions within a body of text|
 | head          | Denotes a header within a body of text i.e. John Smith Will|
-| measure       | Used to mark inheritable items within the text;   |
-| name          | Content Cell  |
-| p             | Content Cell  |
-| persName      | Content Cell  |
+| measure       | Used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable   |
+| name          | Used to mark a name not belonging to a person; often cows and horses were given unique names to better identify them  |
+| p             | Paragraph; is accompanied by an p/ tag to note the end of a paragraph |
+| pb.           | Page break; if a probate is longer than one page. Can be used within a paragraph |
+| persName      | Used to identify name of an individual; only used once per individual within a given probate. Accompanied by type="" and xml: id |
 | place name    | Content Cell  |
 | surname       | Content Cell  |
 | text          | Content Cell  |
@@ -14,5 +16,24 @@
 | xml: id       | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
+
+
+measure
+The measure attribute...
+| Commodity     | Description |
+| ------------- | ------------- |
+| clothes    | Content Cell  |
+| crop       | Content Cell  |
+| livestock  | Content Cell  |
+| papergoods| Content Cell  |
+| weapon     | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
+persName
+| First Header  | Second Header |
+| ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
+
+xml: id
