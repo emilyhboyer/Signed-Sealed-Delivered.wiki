@@ -24,10 +24,12 @@ The measure attribute...
 | ------------- | ------------- |
 | clothes    | Content Cell  |
 | crop       | Content Cell  |
+| land       | Content Cell  |
 | livestock  | Content Cell  |
-| papergoods| Content Cell  |
+| papergoods | Content Cell  |
+| plantation | Content Cell  |
 | weapon     | Content Cell  |
-| Content Cell  | Content Cell  |
+
 
 
 ### persName
@@ -35,5 +37,3 @@ The measure attribute...
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
-
-xml: id
