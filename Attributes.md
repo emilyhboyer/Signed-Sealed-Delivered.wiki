@@ -10,12 +10,11 @@
 | pb           | Page break; if a probate is longer than one page. Can be used within a paragraph |
 | [persName](#persName)      | Used to identify name of an individual; only used once per individual within a given probate. Accompanied by type="" and xml: id |
 | [placename](#placename)     | Used every time a location/province/city are mentioned  |
-| surname       | Content Cell  |
+| surname       | Used for every persName to denote a surname (if applicable) |
 | text          | Content Cell  |
 | unclear       | Content Cell  |
 | xml: id       | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+
 
 
 ### measure
