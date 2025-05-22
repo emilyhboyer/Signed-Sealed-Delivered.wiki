@@ -4,7 +4,7 @@
 | catchwords    | Content Cell  |
 | div           | Used to denote divisions within a body of text|
 | head          | Denotes a header within a body of text i.e. John Smith Will|
-| measure       | Used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable   |
+| [measure] (#measure)       | Used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable   |
 | name          | Used to mark a name not belonging to a person; often cows and horses were given unique names to better identify them  |
 | p             | Paragraph; is accompanied by an p/ tag to note the end of a paragraph |
 | pb.           | Page break; if a probate is longer than one page. Can be used within a paragraph |
@@ -18,7 +18,7 @@
 | Content Cell  | Content Cell  |
 
 
-measure
+#measure
 The measure attribute...
 | Commodity     | Description |
 | ------------- | ------------- |
