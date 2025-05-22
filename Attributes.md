@@ -18,7 +18,7 @@
 | Content Cell  | Content Cell  |
 
 
-## [Measure]
+## [Measure Link]
 The measure attribute...
 | Commodity     | Description |
 | ------------- | ------------- |
