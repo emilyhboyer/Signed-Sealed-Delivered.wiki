@@ -38,9 +38,10 @@ The measure attribute is used to mark inheritable items within the text; accompa
 
 ### persName
 There are several types of relationships mentioned within the various probate records. Below are the most common:
-| First Header  | 
+| type="..."  | 
 | ------------- |
-| Content Cell  | 
+| eldestdaughter  | 
+| Content Cell  |
 | Content Cell  |
 
 
