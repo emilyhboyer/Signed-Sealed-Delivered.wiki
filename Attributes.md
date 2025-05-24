@@ -27,6 +27,7 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | horse      | Content Cell  |
 | land       | Used to describe acres of land that do not have a set name. Ex. "I bequeath John Smith 50 acres of land." The beneficiary inherits land, but the land is not labeled as an established plantation, manor, farm, etc.  |
 | livestock  | Content Cell  |
+| other | Content Cell  
 | papergoods | Content Cell  |
 | plantation | Content Cell  |
 | transportation     | Content Cell  |
