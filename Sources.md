@@ -1,4 +1,10 @@
-There are two copies of probate records for colonial Maryland. The [Archives of Maryland Online](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000415/html/am415--89.html) explains these two sets of records as so:
+When I first sought out the colonial Maryland probates, I came across seemingly two sets or scans of records. Having contacted MSA (Maryland State Archives) help desk to get more information on the, they shared with me the following information:
+
+"Previously, each county had an office of Deputy Commissary that held probate records. When the Commissary became defunct records were transferred to the Register of Wills, which is why we have older wills under the Register of Wills agency. 
+
+During its existence, the Commissary would send copies of its wills to the Prerogative Court, which held jurisdiction for the entire colony of Maryland during British rule. The court was eventually abolished in 1777 and replaced by the Orphans Court and Register of Wills. This is why there are two sets of records. One was held by the counties and the other held by the state court."
+
+The [Archives of Maryland Online](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000415/html/am415--89.html) explains these two sets of records as so:
 
 "The Prerogative Court was located in Annapolis, the county seat, and therefore it was pointless for the Deputy Commissary to keep a duplicate set of records; particularly, since the Register of the Court was almost invariably appointed Deputy Commissary for Anne Arundel County also. Therefore, the proceedings for this county were entered directly into the records of the Prerogative Court. Except, f or Anne Arundel County and the proceedings of the Court itself, the records of the Prerogative Court were duplicated by the records of the Deputy
 Commissaries. Naturally there were some discrepancies. Due to accident, carelessness or other causes, instruments may sometimes
