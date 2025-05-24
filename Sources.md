@@ -11,4 +11,4 @@ Commissaries. Naturally there were some discrepancies. Due to accident, careless
 be found in one set which do not appear in the other."
 
 
-The probate records that I am transcribing are accessed from FamilySearch....
+The probate records that I am transcribing are accessed from FamilySearch, and are identified as being the records from the Prerogative Court, or the copies. 
