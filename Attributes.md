@@ -26,6 +26,7 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | crop       | Often tobacco (Maryland), crop is used to denote a crop left to a beneficiary. Followed by quantity (a whole number, i.e. 100, 150)...unit. Unit is usually lb (pounds)  |
 | horse      | Content Cell  |
 | land       | Used to describe acres of land that do not have a set name. Ex. "I bequeath John Smith 50 acres of land." The beneficiary inherits land, but the land is not labeled as an established plantation, manor, farm, etc.  |
+| linens     | Content Cell  |
 | livestock  | Content Cell  |
 | other | Content Cell  
 | papergoods | Content Cell  |
