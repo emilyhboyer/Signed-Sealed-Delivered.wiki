@@ -47,12 +47,15 @@ There are several types of relationships mentioned within the various probate re
 | daughter  | 
 | eldestdaughter  | 
 | eldestson  |
+| enslaved  | 
 | father-in-law  |
 | goddaughter  | 
 | godson   |
 | sister   |
 | son  |
 | spouse  | 
+| witness  | 
 
+There are times in which the relation between the author and an individual
 
 ### placename
