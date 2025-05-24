@@ -48,6 +48,7 @@ There are several types of relationships mentioned within the various probate re
 | eldestdaughter  | 
 | eldestson  |
 | enslaved  | 
+| executor  |
 | father-in-law  |
 | goddaughter  | 
 | godson   |
@@ -55,6 +56,8 @@ There are several types of relationships mentioned within the various probate re
 | son  |
 | spouse  | 
 | witness  | 
+
+Author attribute...beneficiary...witness does not receive an xml: id because they are typically not inheriting anything. 
 
 There are times in which the relation between the author and an individual
 
