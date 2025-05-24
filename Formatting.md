@@ -1,6 +1,7 @@
 This page explores the formatting of Signed, Sealed, Delivered project. 
 
-# Dashes
+## Dashes
+As seen throughout these records, 
 
 
 dashes 
