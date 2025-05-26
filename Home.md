@@ -26,7 +26,7 @@ Some probate records also mention servants. The word servant and the status of s
 
 
 ## Disclaimer #2
-There are times where people 
+There are times where I do not have all the answers. For example, on multiple documents, the name Benjamin Rozer appears at the bottom of a probate. It is not clear if he is the transcriber or a witness. Research shows that Col. Benjamin Rozer (1647-1681), a planter in Charles County, Maryland, was also at one point the High Sheriff 
 
 
 ...dont have the answer...Benjamin Rozer (unclear of his role, cant guess)
