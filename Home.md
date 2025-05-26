@@ -28,8 +28,7 @@ Some probate records also mention servants. The word servant and the status of s
 ## Disclaimer #2
 There are times where I do not have all the answers. For example, on multiple documents, the name Benjamin Rozer appears at the bottom of a probate. It is not clear if he is the transcriber or a witness. Research shows that Col. Benjamin Rozer (1647-1681), a planter in Charles County, Maryland, was also at one point the "High Sheriffe of Charles County Dated the vxth of April 1667" [[Source]](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000005/html/am5--4.html).
 
-
-...dont have the answer...Benjamin Rozer (unclear of his role, cant guess)
+Because I do not know to what capacity he is acting in the case of these records, I have not included a type="" attribute under <persname>
 
 ## Disclaimer #3
-Not always right
+These records have been transcribed by a human being (Emily Boyer). Because a human has been used at all points of this project, there are bound to be human errors such as formatting errors, spelling mistakes, and missed attributes. There is also the fact that the records that I am transcribing are copies of the original records (see [Sourced](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Sources))
