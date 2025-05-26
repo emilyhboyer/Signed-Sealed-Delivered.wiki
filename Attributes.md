@@ -43,6 +43,9 @@ A measure attribute appears as follows within an .xml document:
 
 In some cases, the commodity being described, such as with the case of horses, may include a longer description of said commodity. I have chosen to include the entirety of a commodities description within the measure attribute as to add more context and detail to what is being discussed within the attribute. An example of this is as follows:
 
+![ashbrooke](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/ashbrooke.png)
+
+Here, the name of the cow has been included within the measure attribute to provide more detail about the inheritable commodity (livestock).
 
 ### xml: id
 As seen in the [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) section, not all individuals receive an xml: id.
