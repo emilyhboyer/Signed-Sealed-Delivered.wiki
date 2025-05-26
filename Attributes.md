@@ -18,7 +18,7 @@
 
 ## lb
 After the p (paragraph) attribute is used, subsequent lines will receive the lb (line break) attribute. This appears as follows:
-![z.wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/z.wade%20screenshot.png)
+![z.wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/zwade.png)
 
 ## measure
 The measure attribute is used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable. The following commodities appear after the measure attribute. An example of this is presented below. Not all commodities will have a quantity amount or a unit number, and thus those do not need to be included for all inheritable items. 
