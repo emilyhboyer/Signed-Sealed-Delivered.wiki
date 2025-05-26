@@ -10,7 +10,7 @@ The following links can provide more guidance on the schema and elements used wi
 * [Sources](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Sources)
 
 
-Disclaimer #1
+## Disclaimer #1
  
 There are a few decisions that I made that I grappled with and thoroughly explored. I recognize that some may disagree with my final decisions, and I welcome those critiques. 
 
@@ -25,11 +25,11 @@ Here, I do not have Balloy in a <measure> attribute. Because they are not benefi
 Some probate records also mention servants. The word servant and the status of servants usually denotes an indentured servant who is under contract with the author of the probate. Servants, like enslaved individuals, do not receive an xml: id because they are usually not set to inherit anything. 
 
 
-Disclaimer #2
+## Disclaimer #2
 There are times where people 
 
 
 ...dont have the answer...Benjamin Rozer (unclear of his role, cant guess)
 
-Disclaimer #3
+## Disclaimer #3
 Not always right
