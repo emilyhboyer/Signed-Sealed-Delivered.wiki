@@ -63,6 +63,12 @@ There are times in which the relation between the author and an individual
 
 As seen in the [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) section, not all individuals receive an xml: id.
 
+"Here, I do not have Balloy in a <measure> attribute. Because enslaved individuals are not beneficiaries and are not receiving any items in the will (typically) enslaved individuals do not need an xml: id. 
 
+Some probate records also mention servants. The word servant and the status of servants usually denotes an indentured servant who is under contract with the author of the probate. Servants, like enslaved individuals, do not receive an xml: id because they are usually not set to inherit anything."
+
+Further, witnesses, often mentioned at the end of a probate record, do not receive an xml: id, unless their name appears earlier in the document and they are set in inherit an item from the author.
+
+Authors, as mentioned above, do not receive an xml: id as they are not inheriting their own goods. 
 
 ### placename
