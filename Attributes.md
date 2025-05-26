@@ -39,6 +39,7 @@ The measure attribute is used to mark inheritable items within the text; accompa
 A measure attribute appears as follows within an .xml document:
 ![wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/wade%20encoding%20exampe.png)
 
+Not all commodities will have a quantity amount or a unit number, and thus those do not need to be included for all inheritable items. 
 
 ## xml: id
 There are times in which the relation between the author and an individual
