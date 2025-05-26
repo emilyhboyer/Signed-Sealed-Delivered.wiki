@@ -37,6 +37,7 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | weapon     | Content Cell  |
 
 A measure attribute appears as follows within an .xml document:
+![wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/wade%20encoding%20exampe.png)
 
 
 ## xml: id
