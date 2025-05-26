@@ -17,6 +17,7 @@
 | xml: id       |Included within a perName attribute and within a measure attribute. Ex.: persName type="nephew" xml:id="JohnMunJr"...<measure commodity="livestock" unit="1" xml:id="JohnMunJr"; This helps to link individuals to the items in which they are inheriting |
 
 ## lb
+For each...
 
 ## measure
 The measure attribute is used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable. 
@@ -26,9 +27,9 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | crop       | Often tobacco (Maryland), crop is used to denote a crop left to a beneficiary. Followed by quantity (a whole number, i.e. 100, 150)...unit. Unit is usually lb (pounds)  |
 | horse      | Content Cell  |
 | land       | Used to describe acres of land that do not have a set name. Ex. "I bequeath John Smith 50 acres of land." The beneficiary inherits land, but the land is not labeled as an established plantation, manor, farm, etc.  |
-| linens     | Content Cell  |
-| livestock  | Content Cell  |
-| other | Content Cell  
+| linens     | Used to describe sheets, bed linens, etc.  |
+| livestock  | Used to describe all livestock animals (cattle, chickens, pigs) except horses, which has it's own category.  |
+| other | Sometimes there are items that do not fall under a specific category. An example of this is a rug, which some might say is furniture, a furnishing, or maybe a woven good or linen. Other should be used when the transcriber is not sure as to where an inheritable items fit within the established categories.| 
 | papergoods | Content Cell  |
 | plantation | Content Cell  |
 | transportation     | Content Cell  |
