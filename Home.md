@@ -31,4 +31,4 @@ There are times where I do not have all the answers. For example, on multiple do
 Because I do not know to what capacity he is acting in the case of these records, I have not included a type="" attribute under <persname>
 
 ## Disclaimer #3
-These records have been transcribed by a human being (Emily Boyer). Because a human has been used at all points of this project, there are bound to be human errors such as formatting errors, spelling mistakes, and missed attributes. There is also the fact that the records that I am transcribing are copies of the original records (see [Sourced](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Sources))
+These records have been transcribed by a human being (Emily Boyer). Because a human has been used at all points of this project, there are bound to be human errors such as formatting errors, spelling mistakes, and missed attributes. There is also the fact that the records that I am transcribing are copies of the original records (see [Sources](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Sources))
