@@ -61,4 +61,8 @@ Author attribute...beneficiary...witness does not receive an xml: id because the
 
 There are times in which the relation between the author and an individual
 
+As seen in the [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) section, not all individuals receive an xml: id.
+
+
+
 ### placename
