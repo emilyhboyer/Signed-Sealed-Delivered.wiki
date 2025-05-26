@@ -20,10 +20,15 @@ Even though that 17th, 18th, and 19th century laws uphold the idea that enslaved
 
 An example of this can be found in the file "MD_CC_PRO_038_1669_Bayne". In this probate record, I have encoded the following: I give also unto my said son John one negro called <persName type="enslaved"><unclear reason="illegible">Balloy</unclear></persName>.
 
-Here, I do not have Balloy in a <measure> attribute. Because this 
+Here, I do not have Balloy in a <measure> attribute. Because they are not beneficiaries and are not receiving any items in the will (typically) enslaved individuals do not need an xml: id. 
+
+Some probate records also mention servants. The word servant and the status of servants usually denotes an indentured servant who is under contract with the author of the probate. Servants, like enslaved individuals, do not receive an xml: id because they are usually not set to inherit anything. 
 
 
 Disclaimer #2
+There are times where people 
+
+
 ...dont have the answer...Benjamin Rozer (unclear of his role, cant guess)
 
 Disclaimer #3
