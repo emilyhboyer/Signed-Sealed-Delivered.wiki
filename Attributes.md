@@ -35,6 +35,9 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | transportation     | Content Cell  |
 | weapon     | Content Cell  |
 
+A measure attribute appears as follows within an .xml document:
+
+
 ## xml: id
 There are times in which the relation between the author and an individual
 
