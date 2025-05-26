@@ -18,7 +18,7 @@
 
 ## lb
 
-### measure
+## measure
 The measure attribute is used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable. 
 | Commodity     | Description |
 | ------------- | ------------- |
@@ -47,7 +47,7 @@ Further, witnesses, often mentioned at the end of a probate record, do not recei
 
 Authors, as mentioned above, do not receive an xml: id as they are not inheriting their own goods. 
 
-### persName
+## persName
 There are several types of relationships mentioned within the various probate records. Below are the most common:
 | type="..."  | 
 | ------------- |
