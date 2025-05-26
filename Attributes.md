@@ -79,7 +79,17 @@ There are several types of relationships mentioned within the various probate re
 | spouse  | 
 | witness  | 
 
-only once...surnames are important, especially for woman...my research...tracking dowries...
+Each individual mentioned within a probate record only needs to be given (1) persName attribute and one xml: id per probate record. There are times in which the same individual may appear in multiple probate records (Luke Gardiner, Benjamin Rozer), and thus they receive the persName attribute once within those given documents. This is done so as to not accidentally create multiple xml: id's for one person, which would make the encoding cluttered and confusing for people to understand who is inheriting what commodity. 
+
+**It is important to note that while persName is used once per indiviual per probate record, their xml: id is used whenever they are said to have been inheriting an item. For example: 
+
+The surname attribute is included within the persName attribute, and appears as follows:
+
+
+This attribute is important in looking at familiar connections within probate records, and is especially important in regard to women mentioned in these records. For example, if a daughter's father is named John Smith and her name is Emily Boyer, it can be surmised that she is married because her last name differs from that of her father's or brother's. 
+
+
 
 
 ## placename
+Unlike persName, every time a place is mentioned (Charles County, a name of a river, provenance of Maryland) receives a placename attribute. This decision was made so that encoders and readers a like could see the frequency of the places mentioned. 
