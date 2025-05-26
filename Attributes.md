@@ -33,12 +33,14 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | livestock  | Used to describe all livestock animals (cattle, chickens, pigs) except horses, which has it's own category.  |
 | other | Sometimes there are items that do not fall under a specific category. An example of this is a rug, which some might say is furniture, a furnishing, or maybe a woven good or linen. Other should be used when the transcriber is not sure as to where an inheritable items fit within the established categories| 
 | papergoods | Used to describe books (Bibles, most commonly), papers, etc.  |
-| plantation | Used only when the word plantation appears in a probate record  |
+| plantation | Used only when the word plantation appears in a probate record. Often land will simply appear as land and can be categorized as such. When the name of a farm or land is mentioned (ex. John Smith Farm), it will not be plantation unless stated as a plantation. Names of farms with receive the name attribute within the measure attribute |
 | transportation   |Used to denote boats, carts, etc.  |
 | weapon     | Weapons often appears as gun or gunnn; swords are also classified under weapon |
 
 A measure attribute appears as follows within an .xml document:
 ![wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/wade%20encoding%20exampe.png)
+
+In some cases, the commodity being described, such as with the case of horses, may include a longer description of said commodity. I have chosen to include the entirety of a commodities description within the measure attribute as to add more context and detail to what is being discussed within the attribute. 
 
 ### xml: id
 As seen in the [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) section, not all individuals receive an xml: id.
