@@ -40,9 +40,7 @@ The measure attribute is used to mark inheritable items within the text; accompa
 A measure attribute appears as follows within an .xml document:
 ![wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/wade%20encoding%20exampe.png)
 
-## xml: id
-There are times in which the relation between the author and an individual
-
+### xml: id
 As seen in the [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) section, not all individuals receive an xml: id.
 
 "Here, I do not have Balloy in a <measure> attribute. Because enslaved individuals are not beneficiaries and are not receiving any items in the will (typically) enslaved individuals do not need an xml: id. 
