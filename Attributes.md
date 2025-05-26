@@ -20,7 +20,8 @@
 For each...
 
 ## measure
-The measure attribute is used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable. 
+The measure attribute is used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable. The following commodities appear after the measure attribute. An example of this is presented below. 
+
 | Commodity     | Description |
 | ------------- | ------------- |
 | clothes    | Used to describe items of clothing left to beneficiary  |
