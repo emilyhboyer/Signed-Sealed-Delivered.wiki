@@ -17,7 +17,8 @@
 | xml: id       |Included within a perName attribute and within a measure attribute. Ex.: persName type="nephew" xml:id="JohnMunJr"...<measure commodity="livestock" unit="1" xml:id="JohnMunJr"; This helps to link individuals to the items in which they are inheriting |
 
 ## lb
-For each...
+After the p (paragraph) attribute is used, subsequent lines will receive the lb (line break) attribute. This appears as follows:
+
 
 ## measure
 The measure attribute is used to mark inheritable items within the text; accompanied by commodity, quantity, unit if applicable. The following commodities appear after the measure attribute. An example of this is presented below. Not all commodities will have a quantity amount or a unit number, and thus those do not need to be included for all inheritable items. 
