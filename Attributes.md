@@ -33,9 +33,9 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | livestock  | Used to describe all livestock animals (cattle, chickens, pigs) except horses, which has it's own category.  |
 | other | Sometimes there are items that do not fall under a specific category. An example of this is a rug, which some might say is furniture, a furnishing, or maybe a woven good or linen. Other should be used when the transcriber is not sure as to where an inheritable items fit within the established categories| 
 | papergoods | Used to describe books (Bibles, most commonly), papers, etc.  |
-| plantation | Used only when the word plantation appears in a probate record.  |
-| transportation     | Content Cell  |
-| weapon     | Content Cell  |
+| plantation | Used only when the word plantation appears in a probate record  |
+| transportation   |Used to denote boats, carts, etc.  |
+| weapon     | Weapons often appears as gun or gunnn; swords are also classified under weapon |
 
 A measure attribute appears as follows within an .xml document:
 ![wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/wade%20encoding%20exampe.png)
