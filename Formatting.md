@@ -1,8 +1,8 @@
 This page explores the formatting of Signed, Sealed, and Delivered project. 
 
-The schema for this project is included in the template.xml document, which can be found...
+The schema for this project is included in the template.xml document, which can be found under probates, [here](https://github.com/emilyhboyer/Signed-Sealed-Delivered). 
 
 ## Dashes
-As seen throughout these records, 
+As seen throughout these probate records, 
 
 ## Signatures & Order
