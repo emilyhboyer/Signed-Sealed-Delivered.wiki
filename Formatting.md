@@ -18,6 +18,9 @@ I have chosen not to encode these dashes, as they do not add any value to the tr
 The last thing included on most probate records is a number and the word sides, as see here:
 ![sideexample](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/sidesexample%20copy.png)
 
+The number (x) and "sides" do not have a unique attribute; they appear in a standard <lb> attribute. They do, however, appear before a signature. For example:
+ 
+
 
 
 ## Signatures
