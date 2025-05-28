@@ -3,7 +3,7 @@ The probate records that I am transcribing and encoding can be found [here](http
 
 ![FamilySearch home page](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/maryland%20state%20archives%20home%20page.png)
 
-The repository can be accessed at the following: [[FamilySearch, Maryland, Register of Wills Records, 1629-1999 home page]](https://www.familysearch.org/en/search/collection/1803986)
+The repository can be accessed at the following: [FamilySearch, Maryland, Register of Wills Records, 1629-1999 home page](https://www.familysearch.org/en/search/collection/1803986)
 
 
 ## Maryland State Archives
