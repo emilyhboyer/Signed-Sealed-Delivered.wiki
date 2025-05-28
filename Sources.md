@@ -24,5 +24,6 @@ The probate records that I am transcribing are accessed from FamilySearch, and a
 
 See [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) (Disclaimer #3) to learn more about my choice to encode this set of records.
 
+## Citation
 The citation for these records is as follows, provided by FamilySearch:
 "Maryland, Register of Wills Records, 1629-1999." Images. FamilySearch. http://FamilySearch.org : 3 December 2024. Citing Prerogative Court. Hall of Records, Annapolis.
