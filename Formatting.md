@@ -8,6 +8,14 @@ On the home page, there is a file titled "[Boyer Probate Tracking.](https://gith
 
 MD_CC_PRO_startpage_year_surname
 
+| Abbreviations  | Description |
+| ------------- | ------------- |
+| MD          |      = state/colony name (Maryland)         |
+| CC          |   County name; Charles County            |
+| PRO          |     = probate; type of record          |
+| startpage          |  Denotes the page number that the probate records starts on in the FamilySearch repository; this number does not change             |
+| year          |  Year that the probate record was created; states within the record, not always in order     |
+| surname         |  Surname of the individual (author) of probate record             |
 
 ## Dashes
 As seen throughout these probate records, some records contain a multitude of dashes that can appear at the end of sentences. This can be seen in David Towell's Will, as pictured below:
