@@ -1,5 +1,7 @@
 The probate records that I am transcribing and encoding can be found [here](https://www.familysearch.org/en/search/collection/1803986). For this interested in exploring these records, a [FamilySearch](https://www.familysearch.org/en/united-states/) account (free) is required. FamilySearch is owned and operated by the Church of Jesus Christ of Latter-day Saints. Sometimes, if a record is especially faded or the handwriting is illegible, I consult [Ancestry](https://www.ancestry.com/c/logout) to see and if I can locate the author/individuals listed in a given probate record. This is also done to try and confirm the spelling of surnames, which can often vary in spelling.
 
+[FamilySearch, Maryland, Register of Wills Records, 1629-1999 home page](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/maryland%20state%20archives%20home%20page.png)
+
 ## Maryland State Archives
 When I first sought out the colonial Maryland probates, I came across seemingly two sets or scans of records. Having contacted MSA (Maryland State Archives) help desk to get more information on the, they shared with me the following information:
 
