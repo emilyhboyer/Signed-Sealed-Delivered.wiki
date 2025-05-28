@@ -6,7 +6,7 @@ The following links can provide more guidance on the schema and elements used wi
 
 * [Attributes](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Attributes)
 * [Formatting](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Formatting)
-* [Process](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Process)
+* [Project History](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Process)
 * [Sources](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Sources)
 
 
