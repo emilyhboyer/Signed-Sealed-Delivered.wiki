@@ -1,6 +1,7 @@
 If you are interested in learning more about this project or wish to potentially contribute to Signed, Sealed, and Delivered, please see the contact information below:
 
 Contact name: Emily Boyer
+
 Email: ssd25.contact@gmail.com
 
 
