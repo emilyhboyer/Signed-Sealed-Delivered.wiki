@@ -17,6 +17,9 @@ I have chosen not to encode these dashes, as they do not add any value to the tr
 ## Sides
 The last thing included on most probate records is a number and the word sides, as see here:
 
+
+
+
 ## Signatures
 At the end of the majority of probate records included in this repository, signatures of the author and of witnesses appear. An example of this appears below:
 ![williamashbrooke](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/williambrookessign.png)
