@@ -16,6 +16,8 @@ I have chosen not to encode these dashes, as they do not add any value to the tr
 
 ## Sides
 The last thing included on most probate records is a number and the word sides, as see here:
+![sideexample](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/sidesexample%20copy.png)
+
 
 
 ## Signatures
