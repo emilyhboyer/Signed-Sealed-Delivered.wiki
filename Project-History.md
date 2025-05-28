@@ -4,4 +4,6 @@ This project began during my first year, second semester (Spring 2024) course "H
 
 This "golden age myth" of women's status in the colonies has two sides. On one hand, 
 
-I argued that what all of these historians fail to consider is how dowries greatly varied from Britain to colonial America because of the fact that enslaved individuals made up a number of young women's dowries, especially in Maryland, where enslaved labor increased as tobacco production ramped up, especially during the early to mid 18th century. Historians such as Marlynn briefly touch upon this subject, such as Salmon's cited case of a women named Hopewell Hebb, who Salmon writes, "
+I argued that what all of these historians fail to consider is how dowries greatly varied from Britain to colonial America because of the fact that enslaved individuals made up a number of young women's dowries, especially in Maryland, where enslaved labor increased as tobacco production ramped up, especially during the early to mid 18th century. Historians such as Marlynn briefly touch upon this subject, such as Salmon's cited case of a women named Hopewell Hebb, who Salmon writes, "...favorite child...will...actually is the youngest child...women setting their children up for success...
+
+This got me interested in looking at how families set up their children for success...daughters played a much more important role...probate record example...judith....
