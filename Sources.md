@@ -17,3 +17,6 @@ be found in one set which do not appear in the other."
 The probate records that I am transcribing are accessed from FamilySearch, and are identified as being the records from the Prerogative Court, or the copies of the original probate records. This is confirmed based on the fact that the signatures and seals that would have present on the original probate records have clearly been copied, as seem here:
 
 See [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) (Disclaimer #3) to learn more about my choice to encode this set of records.
+
+The citation for these records is as follows, provided by FamilySearch:
+"Maryland, Register of Wills Records, 1629-1999." Images. FamilySearch. http://FamilySearch.org : 3 December 2024. Citing Prerogative Court. Hall of Records, Annapolis.
