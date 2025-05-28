@@ -1,4 +1,4 @@
-The probate records that I am transcribing and encoding can be found [here](https://www.familysearch.org/en/search/collection/1803986). For this interested in exploring these records, a FamilySearch account (free) is required. FamilySearch is owned and operated by the the Church of Jesus Christ of Latter-day Saints. 
+The probate records that I am transcribing and encoding can be found [here](https://www.familysearch.org/en/search/collection/1803986). For this interested in exploring these records, a [FamilySearch](https://www.familysearch.org/en/united-states/) account (free) is required. FamilySearch is owned and operated by the the Church of Jesus Christ of Latter-day Saints. 
 
 When I first sought out the colonial Maryland probates, I came across seemingly two sets or scans of records. Having contacted MSA (Maryland State Archives) help desk to get more information on the, they shared with me the following information:
 
