@@ -16,4 +16,4 @@ I have chosen not to encode these dashes, as they do not add any value to the tr
 
 
 ## Signatures & Order
-At the end of the majority of probate records included in this repository, signatures of the author and of witnesses appear. An important reminder is that...copies...
+At the end of the majority of probate records included in this repository, signatures of the author and of witnesses appear. An important reminder is that the probate records transcribed in Signed, Sealed, and Delivered are the prerogative court copies; the signatures and seals included in this copies are not the originals, and have been added by the original transcriber (individual who made copied the original probate records in the 17th century for the prerogative court). 
