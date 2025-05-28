@@ -1,3 +1,7 @@
 ## How Signed, Sealed, and Delivered Got Started
 
-This 
+This project began during my first year, second semester (Spring 2024) course "HIST7314: Research Seminar: World History," or rather "Global Legal History." The final project for this course was open ended, with the only real parameters being that the final assignment (a 15-20 page paper) center around a legal argument, case, event, or debate of our choosing. My final paper "Privilege, Property, and Probates: The Legal Standing and Economic Conditions of White Women in Colonial Maryland, 1632-1777," explored the debate surrounding whether (white) British women or women in colonial Maryland had more of an economic advantage during the early to mid 17th century through the year 1777, when the United States officially declared independence. 
+
+This "golden age myth" of women's status in the colonies has two sides. On one hand, 
+
+I argued that what all of these historians fail to consider is how dowries greatly varied from Britain to colonial America because of the fact that enslaved individuals made up a number of young women's dowries, especially in Maryland, where enslaved labor increased as tobacco production ramped up, especially during the early to mid 18th century. Historians such as Marlynn briefly touch upon this subject, such as Salmon's cited case of a women named Hopewell Hebb, who Salmon writes, "
