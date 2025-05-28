@@ -20,7 +20,7 @@ The last thing included on most probate records is a number and the word sides, 
 
 The number (x) and "sides" do not have a unique attribute; they appear in a standard <lb> attribute. They do, however, appear before a signature. For example:
 
-![sidesorderexample](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/sidesorderexample.png)
+![sidesorder](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/sidesorderexample.png)
 
 Signatures (if included) should be the last item encoded in a probate transcription. 
 
