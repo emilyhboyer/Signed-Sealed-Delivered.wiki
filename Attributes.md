@@ -39,7 +39,7 @@ The measure attribute is used to mark inheritable items within the text; accompa
 | weapon     | Weapons often appears as gun or gunnn; swords are also classified under weapon |
 
 A measure attribute appears as follows within an .xml document:
-![wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/wade%20encoding%20exampe.png)
+![wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/wade%20encoding%20exampe.png)
 
 In some cases, the commodity being described, such as with the case of horses, may include a longer description of said commodity. I have chosen to include the entirety of a commodities description within the measure attribute as to add more context and detail to what is being discussed within the attribute. An example of this is as follows:
 
