@@ -18,11 +18,9 @@ I have chosen not to encode these dashes, as they do not add any value to the tr
 The last thing included on most probate records is a number and the word sides, as see here:
 
 
-
-
 ## Signatures
 At the end of the majority of probate records included in this repository, signatures of the author and of witnesses appear. An example of this appears below:
-![williamashbrooke](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/williambrookessign.png)
+![williamashbrooke](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/williambrookessign.png)
 
 An important reminder is that the probate records transcribed in Signed, Sealed, and Delivered are the prerogative court copies; the signatures and seals included in this copies are not the originals, and have been added by the original transcriber (individual who made copied the original probate records in the 17th century for the prerogative court). Because these signatures are not the originals, I have not assigned them a special element. Rather, I have chosen to state the individuals name within the persName attribute, unless this name has already been repeated elsewhere. This is because if one was to look at the primary source, they can see that it is a signature because of its placement on the document and because of the handwriting. My assumption is that viewers of these records are more ultimately interested in the name that appears on the probate record. 
 
