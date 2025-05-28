@@ -9,7 +9,7 @@ The following links can provide more guidance on the schema and elements used wi
 * [Project History](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Project-History)
 * [Sources](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki/Sources)
 
-
+The encoded probate records can be found on the Signed, Sealed, and Delivered home page, found [here](https://github.com/emilyhboyer/Signed-Sealed-Delivered/tree/main/probates). 
 ## Disclaimer #1
  
 There are a few decisions that I (Emily Boyer) made that I grappled with and thoroughly explored. I recognize that some may disagree with my final decisions, and I welcome those critiques. 
