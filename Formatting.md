@@ -13,7 +13,7 @@ MD_CC_PRO_startpage_year_surname
 | MD          |      = state/colony name (Maryland)         |
 | CC          |   County name; Charles County            |
 | PRO          |     = probate; type of record          |
-| startpage          |  Denotes the page number that the probate records starts on in the FamilySearch repository; this number does not change             |
+| startpage          |  Denotes the page number that the probate records starts on in the FamilySearch repository; this number does not change. This number corresponds to the page as indicated by FamilySearch, not the primary source. This is because some scans are repeated, damaged, and possibly out of order, and scans from FamilySearch are what is being referenced             |
 | year          |  Year that the probate record was created; states within the record, not always in order     |
 | surname         |  Surname of the individual (author) of probate record             |
 
