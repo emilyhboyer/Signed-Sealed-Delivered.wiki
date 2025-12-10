@@ -61,6 +61,7 @@ Further, witnesses, often mentioned at the end of a probate record, do not recei
 Authors, as mentioned above, do not receive an xml: id as they are not inheriting their own goods. 
 
 ![z.wade](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/xmlid%20image.png)
+The above image showcases how an xml:id is able to be used within the <measure> element, which, when the xml:id is selected, with auto-highlight all uses of the unique identifier within the selected document, allowing for viewers to see all of the <measure> elements received by a select individual.
 
 ## persName
 There are several types of relationships mentioned within the various probate records. Below are the most common:
