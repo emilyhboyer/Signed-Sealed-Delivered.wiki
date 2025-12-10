@@ -11,6 +11,7 @@
 | pb           | Page break; if a probate is longer than one page. Can be used within a paragraph |
 | [persName](#persName)      | Used to identify name of an individual; only used once per individual within a given probate. Accompanied by type="" and xml: id |
 | [placename](#placename)     | Used every time a location/province/city are mentioned  |
+| ref | The ref element is used at the end of a transcription (before the end-tag for the paragraph element). It is used to link the webpage of the primary source (FamilySearch) to the xml file |
 | surname       | Used for every persName to denote a surname (if applicable) |
 | text          | Used at the beginning of a document to denote the start of the text; body immediately follows, then div, head, p, lb  |
 | unclear       | Used to denote when a word, phrase, sentence is unclear due to damage to primary document, handwriting, etc. Is followed by reason=""|
