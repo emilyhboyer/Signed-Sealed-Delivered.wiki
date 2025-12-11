@@ -26,7 +26,7 @@ See [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) (Disclai
 
 
 These links to the probate record (as seen on FamilySearch) appears at the end of each transcription inside the <ref> element: An example of this can be seen here:
-[](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/Screenshot%202025-12-11%20at%201.20.12%E2%80%AFPM.png)
+![ref example](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/Screenshot%202025-12-11%20at%201.20.12%E2%80%AFPM.png)
 
 ## Citation
 The citation for these records is as follows, provided by FamilySearch:
