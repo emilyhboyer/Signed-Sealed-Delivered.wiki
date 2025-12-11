@@ -25,8 +25,8 @@ The probate records that I am transcribing are accessed from FamilySearch, and a
 See [Home](https://github.com/emilyhboyer/Signed-Sealed-Delivered/wiki) (Disclaimer #3) to learn more about my choice to encode this set of records.
 
 
-These links to the probate record (as seen on FamilySearch) appears at the end of each transcription inside the <ref> element: An example of this can be seen here: !(
-(https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/Screenshot%202025-12-11%20at%201.20.12%E2%80%AFPM.png)
+These links to the probate record (as seen on FamilySearch) appears at the end of each transcription inside the <ref> element: An example of this can be seen here:
+[](https://github.com/emilyhboyer/Signed-Sealed-Delivered/blob/main/images/Screenshot%202025-12-11%20at%201.20.12%E2%80%AFPM.png)
 
 ## Citation
 The citation for these records is as follows, provided by FamilySearch:
