@@ -1,1 +1,0 @@
-This page will discuss the findings of the Signed, Sealed, and Delivered Project.
